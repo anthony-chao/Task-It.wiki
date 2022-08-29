@@ -1,18 +1,9 @@
-Branches is a project management tool that allows logged in users to deconstruct their goals into manageable action items. 
+Branches is a project management tool that allows logged in users to deconstruct their projects into manageable tasks while also enabling them to visualize the completion status of the project.
 
-Through Branches' tree visualizer, users will be able to identify 
+Branches will help users structure and visualize the workflow of their projects through the tree visualizer. The tree visualizer breaks down the project’s tasks by determining what tasks can be done at the current moment. Tasks that require previous steps to be completed will not be prioritized until the prerequisite tasks are completed. This provides project team members a clear indication of what tasks are upstream and where potential bottlenecks are.
 
-In addition, project managers will be able to assess the progress of the entire project and determine where bottlenecks exist.
+Project managers will be able to invite project team members to collaborate on branches.
 
-Structure, workflow, tree, visualization
+Branches will allow project managers to distribute the workflow by assigning roles and tasks to project members. In addition, project managers will be able to set deadlines for tasks. Deadlines can be seen visually in a calendar.
 
-Whereas more traditional project management platforms present users with a myriad of all their impending tasks, Branches only presents the user with actual action items that the user can work on at that moment.
-
-Action items that have no more dependencies
-
-
-Additionally, each project will have its own group chat so that team members can share progress updates/delays/questions all within one centralized place. 
-
-The tree visualization allows users to clearly identify what tasks are upstream, as well as what purpose their task serves in the grand scheme.
-
-Branches offer users a way to visualize their thought process and take their big idea into to do items.
+Branches will also allow project members to discuss matters related to the project or raise questions, concerns, issues or provide updates through a project chat.
