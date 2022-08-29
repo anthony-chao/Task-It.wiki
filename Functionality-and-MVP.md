@@ -15,3 +15,17 @@
 
 ### 4. Create, read, edit/update and delete tasks
 * Invited project team members will be able to create, edit and delete tasks
+* Users will be able to keep track of the project's status through a progress circle chart and calendar
+
+### 5. Group Chat using Websocket
+* Allow team members to interact and send messages in real time
+* If in the active chat, message will appear without needing to refresh
+* If not in the active chat, user will receive notification (bonus)
+* Users can edit or delete messages they sent
+* Users cannot edit or delete messages another user sent
+
+### 6. Notifications
+* Users will receive a notification when they receive a message
+* All invited project team members will receive a notification when tasks are completed
+
+### 7. Production README
