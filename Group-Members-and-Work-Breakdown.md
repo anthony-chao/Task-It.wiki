@@ -1,4 +1,4 @@
-Andrea de Guzman, Andy Liu, Michael Ng Cen, Anthony Chao
+**Andrea de Guzman, Andy Liu, Michael Ng Cen, Anthony Chao**
 
 ## Day 1
 * Frontend user auth
