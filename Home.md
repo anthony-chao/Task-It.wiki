@@ -1,4 +1,4 @@
-Welcome to the Branches wiki!
+Welcome to the Task-It wiki!
 
 - [Background and Overview](background-and-overview)
 - [Functionality and MVP](https://github.com/anthony-chao/Branches/wiki/Functionality-and-MVP)
